@@ -5,7 +5,7 @@ import requests
 app = Flask(__name__)
 CORS(app)
 
-API_KEY = "b13989793f184149a91141538230103"
+API_KEY = "USED --- YOUR ---- API ---- KEY--- FROM OPENAPI"
 BASE_URL = "https://api.weatherapi.com/v1/current.json"
 
 @app.route("/weather", methods=["GET"])
